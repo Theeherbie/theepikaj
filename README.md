@@ -1,31 +1,133 @@
-# Theepika Jayasekaran | Vetri Tec Solutions
 
-Personal portfolio of **Theepika Jayasekaran**, Founder & CEO of Vetri Tec Solutions, Coimbatore.
-Cybersecurity researcher, ethical hacker and digital forensics investigator, and OWASP Coimbatore Chapter Lead.
+# Theepika Jayasekaran | Cybersecurity Portfolio
 
-**Live site:** https://theepikajayasekaran.github.io
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-B020E0?style=for-the-badge)](https://theeherbie.github.io/theepikaj.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/theepika-jayasekaran-a3184661/)
+[![Vetri Tec Solutions](https://img.shields.io/badge/Vetri%20Tec%20Solutions-Official%20Website-8A2BE2?style=for-the-badge)](https://vetritec.com/)
 
-## About
+## About Me
 
-- 14+ years in cybersecurity: VAPT, digital forensics, incident response, ethical hacking
-- 12,000+ people trained across 30+ institutions in Tamil Nadu
-- 25 Hall of Fame recognitions and 1 Hall of Honors
-- Credited finder of [CVE-2026-56081](https://github.com/Cap-go/capgo/security/advisories/GHSA-j4cx-5pw6-5v5j) (Capgo)
-- Certifications: CHFI, CEH, CCNA, SOC Analyst Foundation, Certified Cyber Warrior
+I am **Theepika Jayasekaran**, Founder & CEO of Vetri Tec Solutions, Coimbatore, India, a Cybersecurity Researcher, Ethical Hacker, Digital Forensics Investigator and cybersecurity trainer with over 14 years of professional experience.
 
-## Site contents
+My work focuses on Vulnerability Assessment and Penetration Testing (VAPT), Digital Forensics, Incident Response, Responsible Vulnerability Disclosure, Cybersecurity Awareness and Corporate Training.
 
-Skills, research, experience, certifications, media and speaking, hall of fame, company services, and contact details.
+## Official Portfolio
 
-## Tech
+Explore my professional journey, cybersecurity research, certifications, leadership roles, achievements and media appearances.
 
-A single static page (`index.html`) with inline HTML, CSS and a little JavaScript. No build step and no dependencies. Hosted on GitHub Pages.
+**Website:** https://theeherbie.github.io/theepikaj.github.io/
 
-## Contact
+## Professional Highlights
 
+- 14+ years of experience in cybersecurity
+- 14,000+ learners and professionals trained
+- 30+ educational institutions reached
+- 23 Hall of Fame recognitions
+- 1 Hall of Honors recognition
+- Discoverer of CVE-2026-56081
+- Computer Hacking Forensic Investigator (CHFI)
+- Published cybersecurity author
+- Cybersecurity awareness speaker and trainer
+
+## Leadership & Community Roles
+
+- Founder & CEO — Vetri Tec Solutions
+- OWASP Coimbatore Chapter Lead
+- Industry Expert Member — Adhoc Board of Studies, Bharathiar University (CDOE)
+- Member — National Cyber Security Research Council (NCSRC)
+
+## Areas of Expertise
+
+- Vulnerability Assessment and Penetration Testing (VAPT)
+- Web and Mobile Application Security
+- Digital Forensics and Cybercrime Investigation
+- Ethical Hacking and Bug Bounty Research
+- Open-Source Intelligence (OSINT)
+- Incident Response
+- Corporate Cybersecurity Training
+- Responsible Vulnerability Disclosure
+
+## Security Research
+
+### CVE-2026-56081
+
+Recognized for identifying and responsibly disclosing a critical authentication logic vulnerability in Cap-go.
+
+- Researcher: Theepika Jayasekaran
+- Finder Credit: Theeherbie
+- Severity: Critical
+
+[View Official GitHub Security Advisory](https://github.com/Cap-go/capgo.app/security/advisories/GHSA-j4cx-5pw6-5v5j)
+
+## Hall of Fame & Recognition
+
+Security research acknowledgements from organisations including:
+
+NASA, IBM, WHO, Nokia, British Airways, Unilever, COSTCO, TATA Motors, Flipkart, SBI Card, ClearTax, DTDC, Dabur India, Zerodha, Quickwork, Sir Ganga Ram Hospital, Orient Electric, Quantiphi, DS Group, BrandMuscle, Think Future Technologies, 2C2P and TMF Group.
+
+### Hall of Honors
+
+- Philips
+
+Recognition does not imply employment, affiliation or endorsement by the respective organisations.
+
+## Media & Press Coverage
+
+- Sona FM — Cybersecurity Awareness Radio Series
+- Pirpagal News
+- Afternoon — English e-paper
+
+## Website Features
+
+- Vetri Tec Solutions-inspired visual identity
+- Dark purple, magenta and lavender theme
+- Full-page animated cybersecurity network background
+- Interactive terminal-inspired profile
+- Responsive desktop and mobile layout
+- Professional research and recognition sections
+- Media and press coverage
+- Smooth navigation and hover effects
+- Reduced-motion accessibility support
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- HTML5 Canvas
+- Google Fonts
+- GitHub Pages
+
+## Hosting
+
+This portfolio is hosted using GitHub Pages.
+
+**Live Website:**
+
+https://theeherbie.github.io/theepikaj.github.io/
+
+## Connect With Me
+
+- Portfolio: https://theeherbie.github.io/theepikaj.github.io/
+- Company Website: https://vetritec.com/
+- LinkedIn: https://www.linkedin.com/in/theepika-jayasekaran-a3184661/
+- GitHub: https://github.com/Theeherbie
 - Email: info@vetritec.com
-- Phone: +91 8300309337 / +91 9566919874
-- Web: https://vetritec.com
-- Address: C-40 First Floor, COXBIT TNAU Campus, Coimbatore – 641003
 
-© 2026 Theepika Jayasekaran. All rights reserved.
+## Professional Collaboration
+
+Open to cybersecurity research collaborations, VAPT engagements, digital forensic consultations, corporate training, institutional partnerships, technical workshops and cybersecurity awareness initiatives.
+
+## License
+
+The source code in this repository is licensed under the MIT License. Personal profile content, professional credentials, branding and third-party media remain subject to their respective ownership rights.
+
+---
+
+**Theepika Jayasekaran**
+
+Founder & CEO | Vetri Tec Solutions
+
+Cybersecurity Researcher | Ethical Hacker | Digital Forensics Investigator
+
+© 2026 Theepika Jayasekaran.
